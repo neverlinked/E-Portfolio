@@ -1,0 +1,2 @@
+/* Import the same styles as Work.css since we're using the same layout structure */
+@import url('../Work/Work.css');

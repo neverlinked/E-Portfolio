@@ -1,0 +1,38 @@
+export const projects = [
+  {
+    id: 1,
+    title: "Logicall Package Tracking",
+    description: "Tracking boxes, products and their barcodes using on-site cameras. Designed for Logicall (https://logicall.com) through Fontys ICT.",
+    image: "/projects/package_tracking.png",
+    column: 1,
+    link: "/work",
+    overlayKey: "logicallOverlay",
+  },
+  {
+    id: 2,
+    title: "FINANCE MERN APP",
+    description: "Dashboard App (MERN + Machine Learning)",
+    image: "/projects/mern_app.png",
+    column: 2,
+    link: "/finance",
+    overlayKey: "financeOverlay",
+  },
+  {
+    id: 3,
+    title: "Designer Portfolio Project",
+    description: "Portfolio for semester 3 at Fontys - ViteJS, React, GSAP, Customease",
+    image: "/projects/creative_portfolio.png",
+    column: 1,
+    link: "/portfolio",
+    overlayKey: "portfolioOverlay",
+  },
+  {
+    id: 5,
+    title: "Stock Trend Prediction: ML & LSTM Forecasting",
+    description: "End-to-end stock price forecasting using Google (GOOG) historical data with ML baselines and LSTM deep learning model",
+    image: "/projects/stock_price.png",
+    column: 2,
+    link: "/stock-prediction",
+    overlayKey: "stockOverlay",
+  },
+];
