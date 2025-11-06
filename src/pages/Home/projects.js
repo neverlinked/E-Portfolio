@@ -1,12 +1,12 @@
 export const projects = [
   {
-    id: 1,
-    title: "Logicall Package Tracking",
-    description: "Tracking boxes, products and their barcodes using on-site cameras. Designed for Logicall (https://logicall.com) through Fontys ICT.",
-    image: "/projects/package_tracking.png",
+    id: 3,
+    title: "Designer Portfolio Project",
+    description: "Portfolio for semester 3 at Fontys - ViteJS, React, GSAP, Customease",
+    image: "/projects/creative_portfolio.png",
     column: 1,
-    link: "/work",
-    overlayKey: "logicallOverlay",
+    link: "/portfolio",
+    overlayKey: "portfolioOverlay",
   },
   {
     id: 2,
@@ -18,13 +18,13 @@ export const projects = [
     overlayKey: "financeOverlay",
   },
   {
-    id: 3,
-    title: "Designer Portfolio Project",
-    description: "Portfolio for semester 3 at Fontys - ViteJS, React, GSAP, Customease",
-    image: "/projects/creative_portfolio.png",
+    id: 1,
+    title: "Logicall Package Tracking",
+    description: "Tracking boxes, products and their barcodes using on-site cameras. Designed for Logicall (https://logicall.com) through Fontys ICT.",
+    image: "/projects/package_tracking.png",
     column: 1,
-    link: "/portfolio",
-    overlayKey: "portfolioOverlay",
+    link: "/work",
+    overlayKey: "logicallOverlay",
   },
   {
     id: 5,

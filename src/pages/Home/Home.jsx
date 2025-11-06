@@ -236,16 +236,16 @@ const Home = () => {
               <h1>Developer</h1>
             </div>
             <div className="header h-2">
-              <h1>AI </h1>
-              <h1>Engineer</h1>
-            </div>
-            <div className="header h-3">
               <h1>Creatieve</h1>
               <h1>ontwikkelaar</h1>
             </div>
+            <div className="header h-3">
+              <h1>Creative</h1>
+              <h1>Developer</h1>
+            </div>
             <div className="header h-4">
-              <h1>ＡＩ</h1>
-              <h1>エンジニア</h1>
+              <h1>Creatieve</h1>
+              <h1>ontwikkelaar</h1>
             </div>
           </div>
         </section>
@@ -341,7 +341,7 @@ const Home = () => {
                     <br></br>
 
                     <br></br>
-                    Back-end experience: Node.js, Express, MongoDB, MySQL, PostgreSQL, Javascript, Python, Django, Java, C#, PHP
+                    Back-end experience: Node.js, Express, MongoDB, MySQL, Javascript, Python
                   </p>
                 </div>
               </div>

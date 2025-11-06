@@ -399,16 +399,7 @@ section.work {
 
 .footer-email h2 {
   font-size: 2.5rem;
-  background: #958151;
-  background: linear-gradient(
-    to left,
-    #958151 0%,
-    #b99c5c 30%,
-    #a8b177 70%,
-    #647756 100%
-  );
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: white;
 }
 
 .footer-content {

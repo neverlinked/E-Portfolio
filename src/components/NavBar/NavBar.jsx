@@ -147,13 +147,6 @@ const NavBar = () => {
             >
               NL
             </p>
-            <p 
-              className={language === 'jp' ? 'current-lang' : ''} 
-              onClick={() => changeLanguage('jp')}
-              style={{ cursor: 'pointer' }}
-            >
-              JP
-            </p>
           </div>
 
           <div className="nav-links">
